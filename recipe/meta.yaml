@@ -3,7 +3,7 @@
 
 package:
   name: r-stampp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c20abd17e2f17da0606096a9439d8db50c32204d2b7c53e55d9ab1c43df11b7b
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
